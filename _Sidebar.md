@@ -1,0 +1,1 @@
+[Wiki Home](https://github.com/h3llrais3r/Auto-Subliminal/wiki)
