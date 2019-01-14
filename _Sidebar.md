@@ -1,5 +1,5 @@
 [Wiki Home](https://github.com/h3llrais3r/Auto-Subliminal/wiki)  
 [FAQ](https://github.com/h3llrais3r/Auto-Subliminal/wiki/FAQ)  
 [Development](https://github.com/h3llrais3r/Auto-Subliminal/wiki/Development)  
-* [Developer mode](https://github.com/h3llrais3r/Auto-Subliminal/wiki/Developer-mode)  
-* [Developer mode](https://github.com/h3llrais3r/Auto-Subliminal/wiki/Frontend development)  
+[Developer mode](https://github.com/h3llrais3r/Auto-Subliminal/wiki/Developer-mode)  
+[Developer mode](https://github.com/h3llrais3r/Auto-Subliminal/wiki/Frontend-development)  
