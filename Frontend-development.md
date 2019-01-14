@@ -21,9 +21,9 @@ npm install --save --save-exact <package>
 * Adapt `gulpfile.js` to include the required javascript, css, images, ...
 
 * Run the gulp build command to include everything in the vendor files
-```
-npm run build
-```
+  ```
+  npm run build
+  ```
 
 ## Adapt application javascript
 Currently all application javascript is still plain ES5 syntax, so you can edit it freely and reload your page to see the changes
