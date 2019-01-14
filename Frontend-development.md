@@ -2,14 +2,14 @@ If you decide to make some changes to the frontend, there are a few tools availa
 Packaging of frontend files (javascript, css, images, ...) is done via Gulp.
 
 ### New Javascript dependency
-* Install runtime package through npm
-```
-npm install --save --save-exact <package>
-```
-
 * Install development package through npm
 ```
 npm install --save-dev --save-exact <package>
+```
+
+* Install runtime package through npm
+```
+npm install --save --save-exact <package>
 ```
 
 * Adapt `gulpfile.js` to include the required javascript, css, images, ...
@@ -18,3 +18,14 @@ npm install --save-dev --save-exact <package>
 ```
 npm run build
 ```
+
+### Adapt application javascript
+Currently all application javascript is still plain ES5 syntax, so you can edit it freely and reload your page to see the changes
+
+### Adapt application style
+Currenlty there is 1 single application stylesheet which is maintained in sass/scss.
+During development, you should run the following command:
+```
+npm run watch
+```
+This will launch a watch process that will watch every change being made to `autosubliminal.scss` and automatically compiled it to the correct location. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
