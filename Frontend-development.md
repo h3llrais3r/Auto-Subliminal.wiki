@@ -30,8 +30,14 @@ Currently all application javascript is still plain ES5 syntax, so you can edit 
 
 ### Adapt application style
 Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which is maintained in sass/scss.
-During development, you should run the following command:
+
+* During development, you should run the following command:
 ```
 npm run watch
 ```
 This will launch a watch process that will watch every change being made to `autosubliminal.scss` and automatically compiled it to the correct location. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
+
+* After code completion, run the gulp build command to include everything in the application files
+```
+npm run build
+```
