@@ -1,6 +1,12 @@
 If you decide to make some changes to the frontend, there are a few tools available to make your life easier.
 Packaging of frontend files (javascript, css, images, ...) is done via Gulp.
 
+## Enable development mode
+Enable development mode before you start with development.
+If you enable it, all javascript and css files will be available in non-minified format, which will make it easier to debug.
+To enable development mode, see [here](https://github.com/h3llrais3r/Auto-Subliminal/wiki/Developer-mode).
+
+
 ## New Javascript dependency
 * Install development package through npm
 ```
