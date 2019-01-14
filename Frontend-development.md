@@ -9,14 +9,14 @@ To enable development mode, see [here](https://github.com/h3llrais3r/Auto-Sublim
 
 ## New Javascript dependency
 * Install development package through npm
-```
-npm install --save-dev --save-exact <package>
-```
+  ```
+  npm install --save-dev --save-exact <package>
+  ```
 
 * Install runtime package through npm
-```
-npm install --save --save-exact <package>
-```
+  ```
+  npm install --save --save-exact <package>
+  ```
 
 * Adapt `gulpfile.js` to include the required javascript, css, images, ...
 
@@ -32,12 +32,14 @@ Currently all application javascript is still plain ES5 syntax, so you can edit 
 Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which is maintained in sass/scss.
 
 * During development, you should run the following command:
-```
-npm run watch
-```
-This will launch a watch process that will watch every change being made to `autosubliminal.scss` and automatically compiled it to the correct location. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
+  ```
+  npm run watch
+  ```
+  This will launch a watch process that will watch every change being made to `autosubliminal.scss` and automatically 
+  compiled it to the correct location. You only need to (hard) reload you browser to see the changes or run with your 
+  browser development tools window open with caching disabled.
 
 * After code completion, run the gulp build command to include everything in the application files
-```
-npm run build
-```
+  ```
+  npm run build
+  ```
