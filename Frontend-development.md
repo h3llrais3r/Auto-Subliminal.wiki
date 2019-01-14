@@ -23,7 +23,7 @@ npm run build
 Currently all application javascript is still plain ES5 syntax, so you can edit it freely and reload your page to see the changes
 
 ### Adapt application style
-Currenlty there is 1 single application stylesheet which is maintained in sass/scss.
+Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which is maintained in sass/scss.
 During development, you should run the following command:
 ```
 npm run watch
