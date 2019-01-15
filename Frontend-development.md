@@ -26,7 +26,7 @@ npm run build
 ```
 
 ## Adapt application javascript
-Currently all application javascript is still plain ES5 syntax, so you can edit it freely and reload your page to see the changes
+Currently all application javascript is still plain ES5 syntax, so you can edit it freely and reload your page to see the changes.
 
 ## Adapt application style
 Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which is maintained in sass/scss.
@@ -36,8 +36,7 @@ Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which
 npm run watch
 ```
 This will launch a watch process that will watch every change being made to `autosubliminal.scss` and automatically 
-compiled it to the correct location. You only need to (hard) reload you browser to see the changes or run with your 
-browser development tools window open with caching disabled.
+compile it to `autosubliminal.css` in the correct location. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
 
 * After code completion, run the gulp build command to include everything in the application files
 ```
