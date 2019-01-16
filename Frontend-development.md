@@ -32,7 +32,7 @@ Currently all application javascript is still plain ES5 syntax, so you can edit 
 ```
 npm run watch
 ```
-This will launch a watch process that will watch every change being made to all `*.js` files and automatically lint it with eslint. If your change is not compliant with the coding guidelines, it will output an error immediately.
+This will launch a watch process that will watch every change being made to all `*.js` files and automatically lint it the changes with eslint. If your change is not compliant with the coding guidelines, it will output a warning or error immediately.
 
 ## Adapt application style
 Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which is maintained in sass/scss.
