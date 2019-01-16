@@ -28,6 +28,12 @@ npm run build
 ## Adapt application javascript
 Currently all application javascript is still plain ES5 syntax, so you can edit it freely and reload your page to see the changes.
 
+* During development, run the watch command
+```
+npm run watch
+```
+This will launch a watch process that will watch every change being made to all `*.js` files and automatically lint it with eslint. If your change is not compliant with the coding guidelines, it will output an error immediately.
+
 ## Adapt application style
 Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which is maintained in sass/scss.
 
