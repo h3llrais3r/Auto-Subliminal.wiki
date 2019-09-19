@@ -1,7 +1,7 @@
 # Reverse Proxy with nginx
 
-```
-location /autosubliminal {
+```nginx
+    location /autosubliminal {
       proxy_pass http://autosubliminal;
       auth_basic off; # this is handled by autosubliminal internally
 
