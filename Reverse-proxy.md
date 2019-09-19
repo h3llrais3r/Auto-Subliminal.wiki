@@ -1,6 +1,6 @@
 # Reverse Proxy with nginx
 
-``
+```
 location /autosubliminal {
       proxy_pass http://autosubliminal;
       auth_basic off; # this is handled by autosubliminal internally
@@ -11,6 +11,6 @@ location /autosubliminal {
       proxy_set_header Connection "upgrade";
       proxy_read_timeout 86400;
     }
-``
+```
 
 See https://github.com/h3llrais3r/Auto-Subliminal/issues/217
