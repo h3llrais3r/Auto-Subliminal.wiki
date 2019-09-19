@@ -14,3 +14,4 @@
 ```
 
 See https://github.com/h3llrais3r/Auto-Subliminal/issues/217
+See also https://github.com/pymedusa/Medusa/wiki/Reverse-Proxy-setup
