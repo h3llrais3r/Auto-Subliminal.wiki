@@ -8,6 +8,8 @@ To enable development mode, see [here](https://github.com/h3llrais3r/Auto-Sublim
 
 
 ## New Javascript dependency
+* Install nodejs/npm (nodejs>=10.12.0)
+
 * Install development package through npm
 ```
 npm install --save-dev --save-exact <package>
