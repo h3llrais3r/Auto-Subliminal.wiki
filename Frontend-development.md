@@ -29,7 +29,7 @@ npm run build
 ```
 
 ## Adapt application javascript
-All javascript files are maintained in the `web/src/js` folder and are transpiled with to `web/static/js` to support all major browsers.
+All javascript files are maintained in the `web/src/js` folder and are transpiled with babel to ES5 in the `web/static/js` folder. This to support as much as browsers as possible.
 
 * During development, run the watch command
 ```
