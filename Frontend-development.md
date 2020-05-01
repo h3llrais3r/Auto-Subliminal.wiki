@@ -29,23 +29,23 @@ npm run build
 ```
 
 ## Adapt application javascript
-Currently all application javascript is still plain ES5 syntax, so you can edit it freely and reload your page to see the changes.
+All javascript files are maintained in the `web/src/js` folder and are transpiled with to `web/static/js` to support all major browsers.
 
 * During development, run the watch command
 ```
 npm run watch
 ```
-This will launch a watch process that will watch every change being made to all `*.js` files and automatically lint it the changes with eslint. If your change is not compliant with the coding guidelines, it will output a warning or error immediately.
+This will launch a watch process that will watch every change being made to all `*.js` files. It automatically lints and transpiles the files to the correct location. If your change is not compliant with the coding guidelines, it will output a warning or error immediately. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
 
 ## Adapt application style
-Currenlty there is 1 single application stylesheet (`autosubliminal.scss`) which is maintained in sass/scss.
+All application stylesheets (currently only `autosubliminal.scss`) are maintained in the `web/src/scss` folder and are compiled with sass to css in the `web/static/css` folder.
 
 * During development, run the watch command
 ```
 npm run watch
 ```
-This will launch a watch process that will watch every change being made to `autosubliminal.scss` and automatically 
-compile it to `autosubliminal.css` in the correct location. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
+This will launch a watch process that will watch every change being made to all `*.scss` files. It automatically lints and
+compiles the files to the correct location. If your change is not compliant with the coding guidelines, it will output a warning or error immediately. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
 
 * After code completion, run the gulp build command to include everything in the application files
 ```
