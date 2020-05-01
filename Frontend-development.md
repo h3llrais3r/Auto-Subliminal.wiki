@@ -47,7 +47,7 @@ npm run watch
 This will launch a watch process that will watch every change being made to all `*.scss` files. It automatically lints and
 compiles the files to the correct location. If your change is not compliant with the coding guidelines, it will output a warning or error immediately. You only need to (hard) reload you browser to see the changes or run with your browser development tools window open with caching disabled.
 
-* After code completion, run the gulp build command to include everything in the application files
+## After code completion, run the gulp build command to include everything in the application files
 ```
 npm run build
 ```
